@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "chathistory",
+    "name": "Persistent Chat History",
+    "description": "Saves your sent chat messages and commands across game restarts.",
+    "version": "1.1",
+    "mcversion": "1.8.9",
+    "logoFile": "chathistory.png",
+    "authorList": ["Zimberkik"],
+    "credits": "Developed with an AI bro"
+  }
+]
